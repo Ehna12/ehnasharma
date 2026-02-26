@@ -3,7 +3,7 @@
 Welcome to my personal portfolio website.  
 This repository contains the source code for a responsive, modern portfolio built to showcase my projects, skills, and engineering journey.
 
-🔗 Live Website: https://ehnasharma.vercel.app
+🔗 Live Website: https://ehnasharma.netlify.app
 
 ---
 
